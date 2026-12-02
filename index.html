@@ -79,8 +79,8 @@
     display: inline-block; font-size: 12px; font-weight: 600; padding: 3px 9px;
     border-radius: 999px; border: 1px solid var(--line); color: var(--muted);
   }
-  footer { margin-top: 40px; color: var(--muted); font-size: 13px; }
-  .version { margin-top: 12px; text-align: right; font-size: 12.5px; }
+  footer { margin-top: 40px; color: var(--muted); font-size: 13px; display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px 16px; }
+  .version { font-size: 13px; }
   .version a { color: inherit; opacity: .8; text-decoration: underline dotted; text-underline-offset: 3px; }
   .version a:hover, .version a:focus-visible { opacity: 1; color: var(--text); }
   dialog {
@@ -120,7 +120,7 @@
   <ul class="grid" id="grid"></ul>
 
   <footer>
-    <div><span id="count"></span> · gehostet im Winkel</div>
+    <div><span id="count"></span> · gehostet im Winkel · Betrieben mit Ökostrom in Winkel</div>
     <div class="version"><a href="#aenderungen" id="version-link">Version <span id="version"></span></a></div>
   </footer>
 
@@ -141,6 +141,8 @@
   // Bei jeder Änderung an der Seite oder an den Spielen oben einen Eintrag ergänzen.
   // Der oberste Eintrag ist die aktuelle Version.
   const CHANGELOG = [
+    { number: "1.8", date: "02.12.2026", text: "Im Fuss steht links neu: Betrieben mit Ökostrom in Winkel." },
+    { number: "1.7", date: "02.12.2026", text: "Spielanzahl und Version stehen im Fuss auf gleicher Höhe." },
     { number: "1.6", date: "02.12.2026", text: "Das Änderungsprotokoll zeigt die Version, prüft auf eine neuere Version und hat einen Knopf zum Neuladen mit Cache leeren." },
     { number: "1.5", date: "27.10.2026", text: "Die Version ist ein Link zum Änderungsprotokoll." },
     { number: "1.4", date: "27.10.2026", text: "Neues Icon für Browser Tab und Homescreen: ein roter Controller." },
