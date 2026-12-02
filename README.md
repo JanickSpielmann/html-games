@@ -49,6 +49,14 @@ Grund: `nginx.conf` ist als einzelne Datei eingebunden. Nach `git pull` ist das 
 
 Die Version steht unten rechts auf der Übersichtsseite und ist ein Link zum Änderungsprotokoll (auch über `#aenderungen` erreichbar). Beides kommt aus der Liste `CHANGELOG` in `index.html` oben im Skript. Bei jeder Änderung oben einen Eintrag mit Nummer, Datum und kurzem Text ergänzen, der oberste Eintrag ist die aktuelle Version.
 
+Die Nummer folgt dem Schema `x.y.z`:
+
+| Stelle | Wann erhöhen | Beispiel |
+| --- | --- | --- |
+| `x` (Major) | Grundlegender Umbau der Seite, `y` und `z` werden 0 | `2.0.0` |
+| `y` (Minor) | Neue Funktion oder neues Spiel, `z` wird 0 | `1.3.0` |
+| `z` (Patch) | Kleine Änderung wie Text, Icon, Layout oder Fehlerbehebung | `1.2.4` |
+
 Beim Öffnen des Änderungsprotokolls holt die Seite `index.html` neu vom Server und vergleicht die oberste Nummer mit der geladenen. Ist online eine neuere Version, färbt sich der Neu laden Knopf rot. Der Knopf leert den Cache und lädt die Seite neu. Das funktioniert nur, solange `const CHANGELOG = [ { number: "…"` in `index.html` so beginnt, weil die Nummer per Muster aus dem Text gelesen wird.
 
 ## Neues Spiel hinzufügen

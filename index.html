@@ -138,17 +138,19 @@
 </div>
 
 <script>
-  // Bei jeder Änderung an der Seite oder an den Spielen oben einen Eintrag ergänzen.
-  // Der oberste Eintrag ist die aktuelle Version.
+  // Versionierung nach x.y.z, bei jeder Änderung oben einen Eintrag ergänzen. Der oberste Eintrag ist die aktuelle Version.
+  // x (Major): grundlegender Umbau der Seite. y (Minor): neue Funktion oder neues Spiel, z wird dann 0.
+  // z (Patch): kleine Änderung wie Text, Icon, Layout oder Fehlerbehebung.
   const CHANGELOG = [
-    { number: "1.8", date: "02.12.2026", text: "Im Fuss steht links neu: Betrieben im Winkel mit Ökostrom und eigener Solaranlage. Der Hinweis auf das Hosting entfällt." },
-    { number: "1.7", date: "02.12.2026", text: "Spielanzahl und Version stehen im Fuss auf gleicher Höhe." },
-    { number: "1.6", date: "02.12.2026", text: "Das Änderungsprotokoll zeigt die Version, prüft auf eine neuere Version und hat einen Knopf zum Neuladen mit Cache leeren." },
-    { number: "1.5", date: "27.10.2026", text: "Die Version ist ein Link zum Änderungsprotokoll." },
-    { number: "1.4", date: "27.10.2026", text: "Neues Icon für Browser Tab und Homescreen: ein roter Controller." },
-    { number: "1.3", date: "27.10.2026", text: "Neues Gamepad Icon für Browser Tab und Homescreen." },
-    { number: "1.2", date: "27.10.2026", text: "Die Version steht rechts unten, mit Datum." },
-    { number: "1.1", date: "27.10.2026", text: "Die Version wird unten auf der Hauptseite angezeigt." }
+    { number: "1.2.3", date: "02.12.2026", text: "Die Versionierung folgt jetzt dem Schema x.y.z. Frühere Versionen sind entsprechend neu nummeriert." },
+    { number: "1.2.2", date: "02.12.2026", text: "Im Fuss steht links neu: Betrieben im Winkel mit Ökostrom und eigener Solaranlage. Der Hinweis auf das Hosting entfällt." },
+    { number: "1.2.1", date: "02.12.2026", text: "Spielanzahl und Version stehen im Fuss auf gleicher Höhe." },
+    { number: "1.2.0", date: "02.12.2026", text: "Das Änderungsprotokoll zeigt die Version, prüft auf eine neuere Version und hat einen Knopf zum Neuladen mit Cache leeren." },
+    { number: "1.1.0", date: "27.10.2026", text: "Die Version ist ein Link zum Änderungsprotokoll." },
+    { number: "1.0.3", date: "27.10.2026", text: "Neues Icon für Browser Tab und Homescreen: ein roter Controller." },
+    { number: "1.0.2", date: "27.10.2026", text: "Neues Gamepad Icon für Browser Tab und Homescreen." },
+    { number: "1.0.1", date: "27.10.2026", text: "Die Version steht rechts unten, mit Datum." },
+    { number: "1.0.0", date: "27.10.2026", text: "Die Version wird unten auf der Hauptseite angezeigt." }
   ];
   const VERSION = CHANGELOG[0];
 
