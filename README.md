@@ -49,6 +49,8 @@ Grund: `nginx.conf` ist als einzelne Datei eingebunden. Nach `git pull` ist das 
 
 Die Version steht unten rechts auf der Übersichtsseite und ist ein Link zum Änderungsprotokoll (auch über `#aenderungen` erreichbar). Beides kommt aus der Liste `CHANGELOG` in `index.html` oben im Skript. Bei jeder Änderung oben einen Eintrag mit Nummer, Datum und kurzem Text ergänzen, der oberste Eintrag ist die aktuelle Version.
 
+Beim Öffnen des Änderungsprotokolls holt die Seite `index.html` neu vom Server und vergleicht die oberste Nummer mit der geladenen. Ist online eine neuere Version, färbt sich der Neu laden Knopf rot. Der Knopf leert den Cache und lädt die Seite neu. Das funktioniert nur, solange `const CHANGELOG = [ { number: "…"` in `index.html` so beginnt, weil die Nummer per Muster aus dem Text gelesen wird.
+
 ## Neues Spiel hinzufügen
 
 1. Ordner mit der HTML Datei und dem Icon anlegen.
